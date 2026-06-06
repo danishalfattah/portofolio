@@ -5,6 +5,7 @@ import Image from "next/image";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { getAllProjects } from "@/lib/projects";
 import ScrollReveal from "@/components/ScrollReveal";
+import { trackProjectCardClick } from "@/lib/analytics";
 
 export default function ProjectsGrid() {
   const projects = getAllProjects();
@@ -69,6 +70,7 @@ export default function ProjectsGrid() {
               <Link
                 href={`/projects/${project.slug}`}
                 className="group relative block overflow-hidden rounded-2xl transition-transform duration-500 hover:scale-[1.03]"
+                onClick={() => trackProjectCardClick(project.title, project.slug)}
               >
                 {/* Thumbnail or Gradient Fallback */}
                 <div

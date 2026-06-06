@@ -5,12 +5,34 @@ import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { getAllProjects } from "@/lib/projects";
 import ScrollReveal from "./ScrollReveal";
+import { useEffect, useRef } from "react";
+import {
+  trackProjectsSectionView,
+  trackProjectCardClick,
+  trackViewAllProjectsClick,
+} from "@/lib/analytics";
 
 export default function ProjectsSection() {
   const projects = getAllProjects().slice(0, 3);
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          trackProjectsSectionView();
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2 },
+    );
+    if (sectionRef.current) observer.observe(sectionRef.current);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section
+      ref={sectionRef}
       id="projects"
       className="relative w-full overflow-hidden py-24 md:py-36"
       style={{
@@ -42,6 +64,7 @@ export default function ProjectsSection() {
               <p
                 className="mb-4 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/40"
                 style={{ fontFamily: "'Inter', sans-serif" }}
+                // eslint-disable-next-line react/jsx-no-comment-textnodes
               >
                 // PORTFOLIO
               </p>
@@ -66,6 +89,7 @@ export default function ProjectsSection() {
               href="/projects"
               className="group flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-white/60 uppercase transition-opacity hover:text-white"
               style={{ fontFamily: "'Inter', sans-serif" }}
+              onClick={trackViewAllProjectsClick}
             >
               VIEW ALL PROJECTS
               <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/30 transition-colors group-hover:bg-white">
@@ -82,6 +106,9 @@ export default function ProjectsSection() {
               <Link
                 href={`/projects/${project.slug}`}
                 className="group relative block overflow-hidden rounded-2xl transition-transform duration-500 hover:scale-[1.03]"
+                onClick={() =>
+                  trackProjectCardClick(project.title, project.slug)
+                }
               >
                 {/* Thumbnail or Gradient Fallback */}
                 <div

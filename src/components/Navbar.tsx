@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { cn } from "@/lib/utils";
+import { trackNavClick, trackNavContactClick } from "@/lib/analytics";
 
 const fadeDown = {
   hidden: { opacity: 0, y: -20 },
@@ -64,6 +65,7 @@ export default function Navbar() {
               href={`#${link.toLowerCase()}`}
               className="text-xs font-medium tracking-[0.2em] text-white/70 uppercase transition-opacity hover:text-white"
               style={{ fontFamily: "'Inter', sans-serif" }}
+              onClick={() => trackNavClick(link.toLowerCase())}
             >
               {link}
             </a>
@@ -88,6 +90,7 @@ export default function Navbar() {
         <a
           href="#contact"
           className="group flex h-10 w-10 items-center justify-center rounded-full border-2 border-white/40 transition-colors duration-300 hover:bg-white"
+          onClick={trackNavContactClick}
         >
           <ArrowUpRight className="h-4 w-4 text-white transition-colors duration-300 group-hover:text-[#111]" />
         </a>

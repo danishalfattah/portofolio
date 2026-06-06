@@ -2,6 +2,13 @@
 
 import { ArrowUpRight, Mail, Github, Linkedin, Instagram, Download } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
+import { useEffect, useRef } from "react";
+import {
+  trackContactSectionView,
+  trackEmailClick,
+  trackCVDownload,
+  trackSocialClick,
+} from "@/lib/analytics";
 
 const socials = [
   { icon: Github, label: "GITHUB", href: "https://github.com/danishalfattah" },
@@ -10,8 +17,24 @@ const socials = [
 ];
 
 export default function ContactSection() {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          trackContactSectionView();
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.3 }
+    );
+    if (sectionRef.current) observer.observe(sectionRef.current);
+    return () => observer.disconnect();
+  }, []);
   return (
     <section
+      ref={sectionRef}
       id="contact"
       className="relative w-full overflow-hidden py-24 md:py-36"
       style={{ background: "#0a0a0a" }}
@@ -67,6 +90,7 @@ export default function ContactSection() {
             <a
               href="mailto:danishalfattah25@gmail.com"
               className="group inline-flex w-full items-center justify-center gap-4 rounded-full border-2 border-white/15 px-6 py-4 transition-all duration-300 hover:border-white hover:bg-white sm:w-auto sm:px-8"
+              onClick={trackEmailClick}
             >
               <Mail className="h-5 w-5 text-white/50 transition-colors group-hover:text-[#111]" />
               <span
@@ -86,6 +110,7 @@ export default function ContactSection() {
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex w-full items-center justify-center gap-3 rounded-full border-2 border-white/15 bg-white/5 px-6 py-4 transition-all duration-300 hover:border-white hover:bg-white/10 sm:w-auto sm:px-8"
+              onClick={trackCVDownload}
             >
               <Download className="h-4 w-4 text-white" />
               <span
@@ -108,6 +133,7 @@ export default function ContactSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center gap-2 text-white/30 transition-colors hover:text-white"
+                onClick={() => trackSocialClick(social.label.toLowerCase())}
               >
                 <social.icon className="h-4 w-4" />
                 <span

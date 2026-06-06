@@ -5,6 +5,12 @@ import Image from "next/image";
 import { ArrowLeft, ArrowUpRight, Github, Globe } from "lucide-react";
 import { getAllProjects, getProjectBySlug } from "@/lib/projects";
 import ScrollReveal from "@/components/ScrollReveal";
+import { useEffect } from "react";
+import {
+  trackProjectLiveLinkClick,
+  trackProjectGithubClick,
+  trackProjectNavigation,
+} from "@/lib/analytics";
 
 export default function ProjectDetail({ slug }: { slug: string }) {
   const project = getProjectBySlug(slug);
@@ -17,6 +23,19 @@ export default function ProjectDetail({ slug }: { slug: string }) {
     currentIndex < allProjects.length - 1
       ? allProjects[currentIndex + 1]
       : null;
+
+  // eslint-disable-next-line react-hooks/rules-of-hooks
+  useEffect(() => {
+    if (typeof window !== "undefined" && window.gtag) {
+      window.gtag("event", "project_view", {
+        project_title: project.title,
+        project_slug: slug,
+        project_category: project.category,
+        project_year: project.year,
+      });
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [slug]);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -116,6 +135,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       rel="noreferrer noopener"
                       className="group flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white transition-all hover:bg-white hover:text-[#111]"
                       style={{ fontFamily: "'Inter', sans-serif" }}
+                      onClick={() => trackProjectLiveLinkClick(project.title, project.link!)}
                     >
                       <Globe className="h-4 w-4" />
                       LIVE WEBSITE
@@ -129,6 +149,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       rel="noreferrer noopener"
                       className="group flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white transition-all hover:bg-white hover:text-[#111]"
                       style={{ fontFamily: "'Inter', sans-serif" }}
+                      onClick={() => trackProjectGithubClick(project.title, project.github!)}
                     >
                       <Github className="h-4 w-4" />
                       GITHUB REPO
@@ -272,6 +293,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <Link
                 href={`/projects/${prevProject.slug}`}
                 className="group flex items-center gap-4 border-b border-white/10 px-6 py-10 transition-colors hover:bg-white/3 md:border-r md:border-b-0 md:px-12"
+                onClick={() => trackProjectNavigation("prev", prevProject.title)}
               >
                 <ArrowLeft className="h-5 w-5 shrink-0 text-white/40 transition-colors group-hover:text-white" />
                 <div>
@@ -301,6 +323,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <Link
                 href={`/projects/${nextProject.slug}`}
                 className="group flex items-center justify-end gap-4 px-6 py-10 text-right transition-colors hover:bg-white/3 md:px-12"
+                onClick={() => trackProjectNavigation("next", nextProject.title)}
               >
                 <div>
                   <p
