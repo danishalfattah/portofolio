@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `${project.title} — Danish Alfattah`,
       description,
-      url: `https://danishalfattah.site/projects/${project.slug}`,
+      url: `https://danishalfattah.vercel.app/projects/${project.slug}`,
       type: "article",
       images: project.thumbnail
         ? [
@@ -62,7 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: project.thumbnail ? [project.thumbnail] : undefined,
     },
     alternates: {
-      canonical: `https://danishalfattah.site/projects/${project.slug}`,
+      canonical: `https://danishalfattah.vercel.app/projects/${project.slug}`,
     },
   };
 }

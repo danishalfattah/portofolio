@@ -34,7 +34,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
         project_year: project.year,
       });
     }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slug]);
 
   const jsonLd = {
@@ -42,16 +42,16 @@ export default function ProjectDetail({ slug }: { slug: string }) {
     "@type": "CreativeWork",
     name: project.title,
     description: project.description,
-    url: `https://danishalfattah.site/projects/${project.slug}`,
+    url: `https://danishalfattah.vercel.app/projects/${project.slug}`,
     dateCreated: project.year,
     author: {
       "@type": "Person",
       name: "Muhammad Danish Alfattah Lubis",
-      url: "https://danishalfattah.site",
+      url: "https://danishalfattah.vercel.app",
     },
     keywords: project.tools.join(", "),
     ...(project.thumbnail && {
-      image: `https://danishalfattah.site${project.thumbnail}`,
+      image: `https://danishalfattah.vercel.app${project.thumbnail}`,
     }),
     ...(project.link && {
       mainEntityOfPage: project.link,
@@ -135,7 +135,9 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       rel="noreferrer noopener"
                       className="group flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white transition-all hover:bg-white hover:text-[#111]"
                       style={{ fontFamily: "'Inter', sans-serif" }}
-                      onClick={() => trackProjectLiveLinkClick(project.title, project.link!)}
+                      onClick={() =>
+                        trackProjectLiveLinkClick(project.title, project.link!)
+                      }
                     >
                       <Globe className="h-4 w-4" />
                       LIVE WEBSITE
@@ -149,7 +151,9 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       rel="noreferrer noopener"
                       className="group flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white transition-all hover:bg-white hover:text-[#111]"
                       style={{ fontFamily: "'Inter', sans-serif" }}
-                      onClick={() => trackProjectGithubClick(project.title, project.github!)}
+                      onClick={() =>
+                        trackProjectGithubClick(project.title, project.github!)
+                      }
                     >
                       <Github className="h-4 w-4" />
                       GITHUB REPO
@@ -293,7 +297,9 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <Link
                 href={`/projects/${prevProject.slug}`}
                 className="group flex items-center gap-4 border-b border-white/10 px-6 py-10 transition-colors hover:bg-white/3 md:border-r md:border-b-0 md:px-12"
-                onClick={() => trackProjectNavigation("prev", prevProject.title)}
+                onClick={() =>
+                  trackProjectNavigation("prev", prevProject.title)
+                }
               >
                 <ArrowLeft className="h-5 w-5 shrink-0 text-white/40 transition-colors group-hover:text-white" />
                 <div>
@@ -323,7 +329,9 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <Link
                 href={`/projects/${nextProject.slug}`}
                 className="group flex items-center justify-end gap-4 px-6 py-10 text-right transition-colors hover:bg-white/3 md:px-12"
-                onClick={() => trackProjectNavigation("next", nextProject.title)}
+                onClick={() =>
+                  trackProjectNavigation("next", nextProject.title)
+                }
               >
                 <div>
                   <p

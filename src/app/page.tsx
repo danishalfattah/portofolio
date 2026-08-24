@@ -10,20 +10,20 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://danishalfattah.site/#website",
-      url: "https://danishalfattah.site",
+      "@id": "https://danishalfattah.vercel.app/#website",
+      url: "https://danishalfattah.vercel.app",
       name: "Muhammad Danish Alfattah Lubis",
       description:
         "Portfolio of Muhammad Danish Alfattah Lubis — Informatics Engineering at University of Brawijaya.",
       publisher: {
-        "@id": "https://danishalfattah.site/#person",
+        "@id": "https://danishalfattah.vercel.app/#person",
       },
     },
     {
       "@type": "Person",
-      "@id": "https://danishalfattah.site/#person",
+      "@id": "https://danishalfattah.vercel.app/#person",
       name: "Muhammad Danish Alfattah Lubis",
-      url: "https://danishalfattah.site",
+      url: "https://danishalfattah.vercel.app",
       jobTitle: "Software Developer",
       description:
         "Informatics Engineering Student at University of Brawijaya specializing in web and mobile development.",
