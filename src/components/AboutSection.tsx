@@ -5,24 +5,31 @@ import ProfileCard from "./ProfileCard";
 import GithubProfileStats from "./GithubProfileStats";
 
 const skills = [
-  "React",
-  "Next.js",
-  "Tailwind CSS",
   "TypeScript",
+  "JavaScript",
   "Java",
   "Kotlin",
-  "Figma",
-  "Express.js",
   "Node.js",
+  "Next.js",
+  "React",
+  "Express.js",
+  "Prisma",
+  "PostgreSQL",
+  "MySQL",
   "MongoDB",
   "Firebase",
+  "Docker",
+  "AWS",
+  "Tailwind CSS",
+  "Jetpack Compose",
+  "Figma",
   "Git",
 ];
 
 const stats = [
   { value: "2x", label: "Web Dev Champion" },
-  { value: "5+", label: "Projects Built" },
-  { value: "1+", label: "Years Experience" },
+  { value: "2", label: "SWE Internships" },
+  { value: "6+", label: "Projects Built" },
 ];
 
 export default function AboutSection() {
@@ -44,7 +51,7 @@ export default function AboutSection() {
         <ScrollReveal>
           <p
             className="mb-4 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/40"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             // ABOUT ME
           </p>
@@ -65,7 +72,7 @@ export default function AboutSection() {
               <h2
                 className="mb-6 text-white uppercase leading-[0.95]"
                 style={{
-                  fontFamily: "'Anton', sans-serif",
+                  fontFamily: "var(--font-anton), sans-serif",
                   fontSize: "clamp(2.5rem, 6vw, 72px)",
                   letterSpacing: "0.03em",
                 }}
@@ -79,13 +86,14 @@ export default function AboutSection() {
             <ScrollReveal direction="right" delay={0.15}>
               <p
                 className="mb-8 max-w-lg text-base leading-relaxed text-white/50"
-                style={{ fontFamily: "'Inter', sans-serif" }}
+                style={{ fontFamily: "var(--font-inter), sans-serif" }}
               >
-                I am a Software Engineering enthusiast focused on crafting
-                high-performance digital experiences. With a strong foundation
-                in Computer Science and hands-on experience in full-stack
-                development, I prioritize building scalable and maintainable
-                solutions that effectively address real-world challenges.
+                I&apos;m a final-year Informatics Engineering student at
+                Universitas Brawijaya (GPA 3.88/4.00). I&apos;ve built
+                concurrency-safe booking APIs, shipped a containerized backend
+                to AWS, and migrated 67,000+ helpdesk tickets to a new system in
+                production. I enjoy turning real requirements into reliable,
+                maintainable software.
               </p>
             </ScrollReveal>
 
@@ -96,7 +104,7 @@ export default function AboutSection() {
                   <span
                     key={skill}
                     className="rounded-full border border-white/15 px-4 py-1.5 text-[11px] font-medium tracking-[0.15em] text-white/60 uppercase transition-colors hover:border-white/50 hover:text-white"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     {skill}
                   </span>
@@ -112,7 +120,7 @@ export default function AboutSection() {
                     <p
                       className="text-3xl font-bold text-white md:text-4xl"
                       style={{
-                        fontFamily: "'Anton', sans-serif",
+                        fontFamily: "var(--font-anton), sans-serif",
                         letterSpacing: "0.02em",
                       }}
                     >
@@ -120,7 +128,7 @@ export default function AboutSection() {
                     </p>
                     <p
                       className="mt-1 text-[10px] font-medium tracking-[0.2em] text-white/30 uppercase"
-                      style={{ fontFamily: "'Inter', sans-serif" }}
+                      style={{ fontFamily: "var(--font-inter), sans-serif" }}
                     >
                       {stat.label}
                     </p>
@@ -145,7 +153,7 @@ function PortraitSpotlight() {
   return (
     <div className="mx-auto flex w-full max-w-sm justify-center">
       <ProfileCard
-        avatarUrl="/hero-portrait.png"
+        avatarUrl="/hero-portrait.webp"
         name=" "
         title=" "
         showUserInfo={false}

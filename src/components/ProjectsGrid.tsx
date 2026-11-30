@@ -17,14 +17,14 @@ export default function ProjectsGrid() {
         <Link
           href="/"
           className="group flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-white/60 uppercase transition-colors hover:text-white"
-          style={{ fontFamily: "'Inter', sans-serif" }}
+          style={{ fontFamily: "var(--font-inter), sans-serif" }}
         >
           <ArrowLeft className="h-4 w-4" />
           BACK HOME
         </Link>
         <span
           className="text-sm font-semibold tracking-[0.25em] text-white uppercase"
-          style={{ fontFamily: "'Inter', sans-serif" }}
+          style={{ fontFamily: "var(--font-inter), sans-serif" }}
         >
           ✱ DANISH
         </span>
@@ -35,7 +35,7 @@ export default function ProjectsGrid() {
         <ScrollReveal>
           <p
             className="mb-4 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/50"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
             // eslint-disable-next-line react/jsx-no-comment-textnodes
           >
             // PORTFOLIO
@@ -45,7 +45,7 @@ export default function ProjectsGrid() {
           <h1
             className="mb-4 text-white uppercase leading-[0.95]"
             style={{
-              fontFamily: "'Anton', sans-serif",
+              fontFamily: "var(--font-anton), sans-serif",
               fontSize: "clamp(3rem, 8vw, 96px)",
               letterSpacing: "0.03em",
             }}
@@ -56,7 +56,7 @@ export default function ProjectsGrid() {
         <ScrollReveal delay={0.15}>
           <p
             className="mb-12 max-w-md text-sm leading-relaxed text-white/50"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             A curated collection of my selected works spanning brand identity,
             web design, mobile apps, and etc.
@@ -82,13 +82,14 @@ export default function ProjectsGrid() {
                       src={project.thumbnail}
                       alt={project.title}
                       fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-cover"
                     />
                   ) : (
                     <div className="flex h-full flex-col items-center justify-center p-6">
                       <span
                         className="text-center text-[12vw] leading-none text-white/10 uppercase sm:text-[6vw] lg:text-[3vw]"
-                        style={{ fontFamily: "'Anton', sans-serif" }}
+                        style={{ fontFamily: "var(--font-anton), sans-serif" }}
                       >
                         {project.title.split(" ")[0]}
                       </span>
@@ -103,14 +104,14 @@ export default function ProjectsGrid() {
                 <div className="absolute right-0 bottom-0 left-0 p-5">
                   <p
                     className="mb-1 text-[10px] font-medium tracking-[0.2em] text-white/60 uppercase"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     {project.category} — {project.year}
                   </p>
                   <h3
                     className="text-xl text-white uppercase md:text-2xl"
                     style={{
-                      fontFamily: "'Anton', sans-serif",
+                      fontFamily: "var(--font-anton), sans-serif",
                       letterSpacing: "0.03em",
                     }}
                   >

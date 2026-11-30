@@ -70,7 +70,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
           <Link
             href="/projects"
             className="group flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-white/70 uppercase transition-colors hover:text-white"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/30 transition-colors group-hover:bg-white">
               <ArrowLeft className="h-3.5 w-3.5 text-white transition-colors group-hover:text-[#111]" />
@@ -93,6 +93,8 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                 src={project.thumbnail}
                 alt={project.title}
                 fill
+                priority
+                sizes="100vw"
                 className="object-cover object-top opacity-50 mix-blend-overlay"
               />
             </div>
@@ -106,7 +108,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
             <ScrollReveal>
               <p
                 className="mb-3 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/70"
-                style={{ fontFamily: "'Inter', sans-serif" }}
+                style={{ fontFamily: "var(--font-inter), sans-serif" }}
               >
                 {project.category} — {project.year}
               </p>
@@ -115,7 +117,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <h1
                 className="text-white uppercase leading-[0.9]"
                 style={{
-                  fontFamily: "'Anton', sans-serif",
+                  fontFamily: "var(--font-anton), sans-serif",
                   fontSize: "clamp(3rem, 10vw, 140px)",
                   letterSpacing: "0.03em",
                 }}
@@ -134,7 +136,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       target="_blank"
                       rel="noreferrer noopener"
                       className="group flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white transition-all hover:bg-white hover:text-[#111]"
-                      style={{ fontFamily: "'Inter', sans-serif" }}
+                      style={{ fontFamily: "var(--font-inter), sans-serif" }}
                       onClick={() =>
                         trackProjectLiveLinkClick(project.title, project.link!)
                       }
@@ -150,7 +152,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       target="_blank"
                       rel="noreferrer noopener"
                       className="group flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs font-semibold tracking-[0.15em] text-white transition-all hover:bg-white hover:text-[#111]"
-                      style={{ fontFamily: "'Inter', sans-serif" }}
+                      style={{ fontFamily: "var(--font-inter), sans-serif" }}
                       onClick={() =>
                         trackProjectGithubClick(project.title, project.github!)
                       }
@@ -175,7 +177,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <ScrollReveal>
                 <p
                   className="mb-3 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/40"
-                  style={{ fontFamily: "'Inter', sans-serif" }}
+                  style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   // eslint-disable-next-line react/jsx-no-comment-textnodes
                 >
                   // OVERVIEW
@@ -184,7 +186,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <ScrollReveal delay={0.1}>
                 <p
                   className="text-lg leading-relaxed text-white/70 md:text-xl md:leading-relaxed"
-                  style={{ fontFamily: "'Inter', sans-serif" }}
+                  style={{ fontFamily: "var(--font-inter), sans-serif" }}
                 >
                   {project.description}
                 </p>
@@ -208,13 +210,13 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                     <div className="rounded-xl border border-white/10 bg-white/3 p-5">
                       <p
                         className="mb-2 text-[9px] font-semibold tracking-[0.3em] uppercase text-white/35"
-                        style={{ fontFamily: "'Inter', sans-serif" }}
+                        style={{ fontFamily: "var(--font-inter), sans-serif" }}
                       >
                         {meta.label}
                       </p>
                       <p
                         className="text-sm font-medium text-white"
-                        style={{ fontFamily: "'Inter', sans-serif" }}
+                        style={{ fontFamily: "var(--font-inter), sans-serif" }}
                       >
                         {meta.value}
                       </p>
@@ -228,7 +230,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                 <div className="mt-4 rounded-xl border border-white/10 bg-white/3 p-5">
                   <p
                     className="mb-3 text-[9px] font-semibold tracking-[0.3em] uppercase text-white/35"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     TOOLS
                   </p>
@@ -237,7 +239,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                       <span
                         key={tool}
                         className="rounded-full border border-white/15 px-3 py-1 text-[10px] font-medium tracking-[0.15em] text-white/70 uppercase"
-                        style={{ fontFamily: "'Inter', sans-serif" }}
+                        style={{ fontFamily: "var(--font-inter), sans-serif" }}
                       >
                         {tool}
                       </span>
@@ -256,7 +258,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
           <ScrollReveal>
             <p
               className="mb-10 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/40"
-              style={{ fontFamily: "'Inter', sans-serif" }}
+              style={{ fontFamily: "var(--font-inter), sans-serif" }}
               // eslint-disable-next-line react/jsx-no-comment-textnodes
             >
               // KEY OUTCOMES
@@ -269,7 +271,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                   <span
                     className="shrink-0 text-3xl font-bold text-white/30 md:text-4xl"
                     style={{
-                      fontFamily: "'Anton', sans-serif",
+                      fontFamily: "var(--font-anton), sans-serif",
                       letterSpacing: "0.02em",
                     }}
                   >
@@ -277,7 +279,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                   </span>
                   <p
                     className="text-sm leading-relaxed text-white/60 md:text-base"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     {highlight}
                   </p>
@@ -305,14 +307,14 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                 <div>
                   <p
                     className="text-[9px] font-semibold tracking-[0.3em] uppercase text-white/35"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     PREVIOUS PROJECT
                   </p>
                   <p
                     className="mt-1 text-lg text-white uppercase md:text-xl"
                     style={{
-                      fontFamily: "'Anton', sans-serif",
+                      fontFamily: "var(--font-anton), sans-serif",
                       letterSpacing: "0.03em",
                     }}
                   >
@@ -336,14 +338,14 @@ export default function ProjectDetail({ slug }: { slug: string }) {
                 <div>
                   <p
                     className="text-[9px] font-semibold tracking-[0.3em] uppercase text-white/35"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     NEXT PROJECT
                   </p>
                   <p
                     className="mt-1 text-lg text-white uppercase md:text-xl"
                     style={{
-                      fontFamily: "'Anton', sans-serif",
+                      fontFamily: "var(--font-anton), sans-serif",
                       letterSpacing: "0.03em",
                     }}
                   >

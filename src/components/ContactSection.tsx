@@ -51,7 +51,7 @@ export default function ContactSection() {
         <ScrollReveal>
           <p
             className="mb-4 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/40"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             // GET IN TOUCH
           </p>
@@ -62,7 +62,7 @@ export default function ContactSection() {
           <h2
             className="mb-6 text-white uppercase leading-[0.95]"
             style={{
-              fontFamily: "'Anton', sans-serif",
+              fontFamily: "var(--font-anton), sans-serif",
               fontSize: "clamp(2.5rem, 8vw, 96px)",
               letterSpacing: "0.03em",
             }}
@@ -76,7 +76,7 @@ export default function ContactSection() {
         <ScrollReveal delay={0.2}>
           <p
             className="mx-auto mb-12 max-w-md text-base leading-relaxed text-white/40"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             Have a project in mind or just want to say hello? I&apos;m always
             open to new ideas and collaborations.
@@ -95,7 +95,7 @@ export default function ContactSection() {
               <Mail className="h-5 w-5 text-white/50 transition-colors group-hover:text-[#111]" />
               <span
                 className="text-xs font-semibold tracking-[0.2em] text-white  transition-colors group-hover:text-[#111] sm:text-sm"
-                style={{ fontFamily: "'Inter', sans-serif" }}
+                style={{ fontFamily: "var(--font-inter), sans-serif" }}
               >
                 danishalfattah25@gmail.com
               </span>
@@ -115,7 +115,7 @@ export default function ContactSection() {
               <Download className="h-4 w-4 text-white" />
               <span
                 className="text-xs font-semibold tracking-[0.2em] text-white uppercase sm:text-sm"
-                style={{ fontFamily: "'Inter', sans-serif" }}
+                style={{ fontFamily: "var(--font-inter), sans-serif" }}
               >
                 DOWNLOAD CV
               </span>
@@ -138,7 +138,7 @@ export default function ContactSection() {
                 <social.icon className="h-4 w-4" />
                 <span
                   className="text-[10px] font-medium tracking-[0.2em] uppercase"
-                  style={{ fontFamily: "'Inter', sans-serif" }}
+                  style={{ fontFamily: "var(--font-inter), sans-serif" }}
                 >
                   {social.label}
                 </span>

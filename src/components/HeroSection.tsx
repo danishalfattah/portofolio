@@ -13,15 +13,20 @@ const techStack = [
   { name: "EXPRESS.JS", url: "https://cdn.simpleicons.org/express/ffffff" },
   { name: "MONGODB", url: "https://cdn.simpleicons.org/mongodb/ffffff" },
   { name: "TYPESCRIPT", url: "https://cdn.simpleicons.org/typescript/ffffff" },
+  { name: "POSTGRESQL", url: "https://cdn.simpleicons.org/postgresql/ffffff" },
+  { name: "MYSQL", url: "https://cdn.simpleicons.org/mysql/ffffff" },
+  { name: "PRISMA", url: "https://cdn.simpleicons.org/prisma/ffffff" },
+  { name: "DOCKER", url: "https://cdn.simpleicons.org/docker/ffffff" },
+  { name: "KOTLIN", url: "https://cdn.simpleicons.org/kotlin/ffffff" },
 ];
 
 const ease = [0.25, 0.4, 0.25, 1] as const;
 
 export default function HeroSection() {
   const roles = [
-    "SOFTWARE DEV",
+    "SOFTWARE ENGINEER",
+    "BACKEND DEV",
     "FULL STACK DEV",
-    "FRONT END DEV",
     "INFORMATICS STUDENT",
   ];
 
@@ -44,7 +49,7 @@ export default function HeroSection() {
         <span
           className="whitespace-nowrap text-white text-[28vw] leading-none uppercase"
           style={{
-            fontFamily: "'Anton', sans-serif",
+            fontFamily: "var(--font-anton), sans-serif",
             opacity: 0.05,
             filter: "blur(4px)",
           }}
@@ -72,18 +77,19 @@ export default function HeroSection() {
         <motion.h1
           className="z-10 flex flex-col items-center justify-center text-center text-white uppercase leading-[0.9]"
           style={{
-            fontFamily: "'Anton', sans-serif",
+            fontFamily: "var(--font-anton), sans-serif",
             fontSize: "clamp(3.5rem, 10vw, 160px)",
             letterSpacing: "0.04em",
           }}
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.5, ease }}
+          initial={{ y: 30 }}
+          animate={{ y: 0 }}
+          transition={{ duration: 0.8, delay: 0.1, ease }}
         >
           <RotatingText
             texts={roles}
             mainClassName="overflow-hidden px-2 sm:px-4 justify-center"
             staggerFrom="first"
+            animatePresenceInitial={false}
             initial={{ y: "100%", opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: "-120%", opacity: 0 }}
@@ -99,23 +105,23 @@ export default function HeroSection() {
         {/* Bottom‑left intro — positioned absolutely anchored to bottom left */}
         <motion.div
           className="absolute bottom-28 left-6 z-10 w-full max-w-[280px] text-left text-white md:bottom-28 md:left-12 md:max-w-xs"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.8, ease }}
+          initial={{ y: 20 }}
+          animate={{ y: 0 }}
+          transition={{ duration: 0.7, delay: 0.2, ease }}
         >
           <p
             className="mb-1 text-[10px] font-semibold tracking-[0.3em] uppercase opacity-40"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             // INTRODUCTION
           </p>
           <p
             className="text-sm leading-relaxed font-light text-white/70"
-            style={{ fontFamily: "'Inter', sans-serif" }}
+            style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             I&apos;m <strong className="font-semibold text-white">Danish</strong> — a
-            Software Engineering enthusiast crafting high‑performance digital
-            experiences.
+            final-year Informatics student building backend APIs and full-stack
+            web apps, with two software engineering internships.
           </p>
         </motion.div>
 
@@ -141,7 +147,7 @@ export default function HeroSection() {
                 />
                 <span
                   className="text-sm font-semibold tracking-[0.25em] text-white uppercase whitespace-nowrap select-none"
-                  style={{ fontFamily: "'Inter', sans-serif" }}
+                  style={{ fontFamily: "var(--font-inter), sans-serif" }}
                 >
                   {tech.name}
                 </span>

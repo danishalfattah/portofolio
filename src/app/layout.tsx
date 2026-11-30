@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Anton, Inter } from "next/font/google";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
@@ -8,8 +8,14 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
+const anton = Anton({
+  variable: "--font-anton",
+  weight: "400",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://danishalfattah.site"),
+  metadataBase: new URL("https://danishalfattah.vercel.app"),
   title: {
     default: "Muhammad Danish Alfattah Lubis — Portfolio",
     template: "%s | Muhammad Danish Alfattah Lubis",
@@ -32,14 +38,14 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Muhammad Danish Alfattah Lubis",
-      url: "https://danishalfattah.site",
+      url: "https://danishalfattah.vercel.app",
     },
   ],
   creator: "Muhammad Danish Alfattah Lubis",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://danishalfattah.site",
+    url: "https://danishalfattah.vercel.app",
     siteName: "Muhammad Danish Alfattah Lubis",
     title: "Muhammad Danish Alfattah Lubis — Portfolio",
     description:
@@ -63,7 +69,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://danishalfattah.site",
+    canonical: "https://danishalfattah.vercel.app",
   },
 };
 
@@ -74,19 +80,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className={`${inter.variable} antialiased`}>
+      <body className={`${inter.variable} ${anton.variable} antialiased`}>
         {children}
         {process.env.NEXT_PUBLIC_GA_ID && (
           <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />

@@ -1,5 +1,6 @@
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
+import ExperienceSection from "@/components/ExperienceSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import ContactSection from "@/components/ContactSection";
 import Navbar from "@/components/Navbar";
@@ -24,9 +25,9 @@ const jsonLd = {
       "@id": "https://danishalfattah.vercel.app/#person",
       name: "Muhammad Danish Alfattah Lubis",
       url: "https://danishalfattah.vercel.app",
-      jobTitle: "Software Developer",
+      jobTitle: "Software Engineer",
       description:
-        "Informatics Engineering Student at University of Brawijaya specializing in web and mobile development.",
+        "Final-year Informatics Engineering student at University of Brawijaya building backend APIs and full-stack web applications.",
       alumniOf: {
         "@type": "CollegeOrUniversity",
         name: "University of Brawijaya",
@@ -45,6 +46,11 @@ const jsonLd = {
         "Node.js",
         "Firebase",
         "MongoDB",
+        "PostgreSQL",
+        "MySQL",
+        "Prisma",
+        "Docker",
+        "AWS",
       ],
     },
   ],
@@ -61,6 +67,7 @@ export default function Home() {
         <Navbar />
         <HeroSection />
         <AboutSection />
+        <ExperienceSection />
         <ProjectsSection />
         <ContactSection />
       </main>

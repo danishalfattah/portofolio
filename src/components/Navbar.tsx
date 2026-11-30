@@ -42,7 +42,7 @@ export default function Navbar() {
       <motion.a
         href="#"
         className="text-sm font-semibold tracking-[0.25em] text-white uppercase"
-        style={{ fontFamily: "'Inter', sans-serif" }}
+        style={{ fontFamily: "var(--font-inter), sans-serif" }}
         variants={fadeDown}
         initial="hidden"
         animate="visible"
@@ -59,12 +59,12 @@ export default function Navbar() {
         animate="visible"
         custom={0.1}
       >
-        {["ABOUT", "PROJECTS", "CONTACT"].map((link) => (
+        {["ABOUT", "EXPERIENCE", "PROJECTS", "CONTACT"].map((link) => (
           <li key={link}>
             <a
               href={`#${link.toLowerCase()}`}
               className="text-xs font-medium tracking-[0.2em] text-white/70 uppercase transition-opacity hover:text-white"
-              style={{ fontFamily: "'Inter', sans-serif" }}
+              style={{ fontFamily: "var(--font-inter), sans-serif" }}
               onClick={() => trackNavClick(link.toLowerCase())}
             >
               {link}
@@ -83,7 +83,7 @@ export default function Navbar() {
       >
         <span
           className="hidden text-xs font-medium tracking-[0.2em] text-white/70 uppercase sm:inline"
-          style={{ fontFamily: "'Inter', sans-serif" }}
+          style={{ fontFamily: "var(--font-inter), sans-serif" }}
         >
           // CONTACT ME
         </span>

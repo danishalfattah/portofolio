@@ -86,7 +86,7 @@ export const projects: Project[] = [
         slug: "growth",
         title: "GROWTH",
         category: "MOBILE APP · SUSTAINABILITY",
-        year: "2024",
+        year: "2025",
         gradient: "linear-gradient(135deg, #222 0%, #111 50%, #3a3a3a 100%)",
         thumbnail: "/projects/growth-thumb.png",
         description:
@@ -107,7 +107,7 @@ export const projects: Project[] = [
         slug: "website-desa-slamparejo",
         title: "DESA SLAMPAREJO",
         category: "WEB · CMS",
-        year: "2024",
+        year: "2025",
         gradient: "linear-gradient(135deg, #1a1a1a 0%, #333 50%, #222 100%)",
         thumbnail: "/projects/desa-thumb.png",
         description:

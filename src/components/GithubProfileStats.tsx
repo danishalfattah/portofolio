@@ -16,7 +16,7 @@ export default function GithubProfileStats() {
         <h3 
           className="mb-8 text-center text-white uppercase leading-[0.95]"
           style={{ 
-            fontFamily: "'Anton', sans-serif", 
+            fontFamily: "var(--font-anton), sans-serif", 
             fontSize: "clamp(2rem, 4vw, 36px)",
             letterSpacing: "0.03em" 
           }}
@@ -27,7 +27,7 @@ export default function GithubProfileStats() {
         <div 
           className="w-full flex overflow-x-auto hide-scrollbar text-white/80" 
           style={{ 
-            fontFamily: "'Inter', sans-serif",
+            fontFamily: "var(--font-inter), sans-serif",
             fontSize: "0.85rem"
           }}
         >

@@ -47,7 +47,7 @@ export default function ProjectsSection() {
         <span
           className="whitespace-nowrap text-white text-[20vw] leading-none uppercase"
           style={{
-            fontFamily: "'Anton', sans-serif",
+            fontFamily: "var(--font-anton), sans-serif",
             opacity: 0.04,
             filter: "blur(3px)",
           }}
@@ -63,7 +63,7 @@ export default function ProjectsSection() {
             <ScrollReveal>
               <p
                 className="mb-4 text-[10px] font-semibold tracking-[0.35em] uppercase text-white/40"
-                style={{ fontFamily: "'Inter', sans-serif" }}
+                style={{ fontFamily: "var(--font-inter), sans-serif" }}
                 // eslint-disable-next-line react/jsx-no-comment-textnodes
               >
                 // PORTFOLIO
@@ -73,7 +73,7 @@ export default function ProjectsSection() {
               <h2
                 className="text-white uppercase leading-[0.95]"
                 style={{
-                  fontFamily: "'Anton', sans-serif",
+                  fontFamily: "var(--font-anton), sans-serif",
                   fontSize: "clamp(2.5rem, 6vw, 72px)",
                   letterSpacing: "0.03em",
                 }}
@@ -88,7 +88,7 @@ export default function ProjectsSection() {
             <Link
               href="/projects"
               className="group flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-white/60 uppercase transition-opacity hover:text-white"
-              style={{ fontFamily: "'Inter', sans-serif" }}
+              style={{ fontFamily: "var(--font-inter), sans-serif" }}
               onClick={trackViewAllProjectsClick}
             >
               VIEW ALL PROJECTS
@@ -120,13 +120,14 @@ export default function ProjectsSection() {
                       src={project.thumbnail}
                       alt={project.title}
                       fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover"
                     />
                   ) : (
                     <div className="flex h-full flex-col items-center justify-center p-6">
                       <span
                         className="text-center text-[8vw] leading-none text-white/8 uppercase md:text-[3vw]"
-                        style={{ fontFamily: "'Anton', sans-serif" }}
+                        style={{ fontFamily: "var(--font-anton), sans-serif" }}
                       >
                         {project.title.split(" ")[0]}
                       </span>
@@ -141,14 +142,14 @@ export default function ProjectsSection() {
                 <div className="absolute right-0 bottom-0 left-0 p-5">
                   <p
                     className="mb-1 text-[10px] font-medium tracking-[0.2em] text-white/50 uppercase"
-                    style={{ fontFamily: "'Inter', sans-serif" }}
+                    style={{ fontFamily: "var(--font-inter), sans-serif" }}
                   >
                     {project.category} — {project.year}
                   </p>
                   <h3
                     className="text-xl text-white uppercase md:text-2xl"
                     style={{
-                      fontFamily: "'Anton', sans-serif",
+                      fontFamily: "var(--font-anton), sans-serif",
                       letterSpacing: "0.03em",
                     }}
                   >
