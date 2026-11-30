@@ -5,6 +5,7 @@ export interface Project {
     year: string;
     gradient: string;
     thumbnail?: string; // Optional thumbnail image path
+    summary: string; // One-line pitch shown on cards and lists
     description: string;
     client: string;
     role: string;
@@ -23,6 +24,8 @@ export const projects: Project[] = [
         year: "2025",
         gradient: "linear-gradient(135deg, #333 0%, #1a1a1a 50%, #555 100%)",
         thumbnail: "/projects/cvjitu-thumb.png",
+        summary:
+            "AI resume analyzer that scores a CV against a job description with Google Gemini, then generates an ATS-friendly PDF instantly.",
         description:
             "Developed an intelligent platform designed to optimize job applications. The system leverages Google Gemini AI to analyze resumes against job descriptions, providing real-time scoring (0-100) and actionable feedback. It features a dynamic PDF generation engine that creates ATS-friendly resumes instantly, streamlining the job-seeking process with modern automation.",
         client: "Competition Project",
@@ -45,11 +48,13 @@ export const projects: Project[] = [
         year: "2025",
         gradient: "linear-gradient(135deg, #111 0%, #2a2a2a 50%, #444 100%)",
         thumbnail: "/projects/lapor-warga-thumb.png",
+        summary:
+            "Citizen reporting prototype with a custom glassmorphism design system and an interactive map for pinning report locations.",
         description:
             "Designed and developed a high-fidelity frontend prototype for a citizen reporting system. The project focuses on advanced UI/UX patterns, utilizing a custom Glassmorphism design system and smooth animations with Framer Motion. It features an interactive map interface for pinning report locations, ensuring a seamless and responsive user experience across devices.",
         client: "Competition Project",
         role: "Frontend Engineer",
-        duration: "1 months",
+        duration: "1 month",
         tools: ["Next.js", "Framer Motion", "Google Maps API", "Tailwind CSS"],
         highlights: [
             "Designed custom Glassmorphism design system with advanced UI/UX patterns",
@@ -67,6 +72,8 @@ export const projects: Project[] = [
         year: "2024",
         gradient: "linear-gradient(135deg, #444 0%, #222 50%, #111 100%)",
         thumbnail: "/projects/vgym-thumb.png",
+        summary:
+            "Immersive 3D web experience for exploring gym equipment, rendered interactively in the browser with Three.js.",
         description:
             "Created an immersive 3D web experience for showcasing gym equipment. Leveraging Astro's Island Architecture, the project achieves high-performance loading scores while rendering complex 3D models interactively in the browser. It demonstrates advanced skills in WebGL and creative coding, bridging the gap between web performance and high-fidelity visuals.",
         client: "Academic Project",
@@ -89,6 +96,8 @@ export const projects: Project[] = [
         year: "2025",
         gradient: "linear-gradient(135deg, #222 0%, #111 50%, #3a3a3a 100%)",
         thumbnail: "/projects/growth-thumb.png",
+        summary:
+            "Gamified Android app that rewards users with points for depositing waste, with QR scanning and a map of nearby partners.",
         description:
             "Engineered a native Android application that promotes environmental sustainability through gamification. Users earn points by depositing waste, which they can exchange for rewards. The app integrates real-time QR code scanning and Google Maps for locating nearby waste deposit partners.",
         client: "Academic Project",
@@ -110,11 +119,13 @@ export const projects: Project[] = [
         year: "2025",
         gradient: "linear-gradient(135deg, #1a1a1a 0%, #333 50%, #222 100%)",
         thumbnail: "/projects/desa-thumb.png",
+        summary:
+            "Official village website with a custom CMS so village officials can publish news and public information on their own.",
         description:
             "Led the digital transformation initiative for Slamparejo Village during the Community Service Program (KKN). Developed a responsive official website with a custom Content Management System (CMS), empowering village officials to manage news, administrative data, and public information independently without technical assistance. This project improved information transparency and public service accessibility.",
         client: "Desa Slamparejo",
         role: "Fullstack Developer",
-        duration: "1 months",
+        duration: "1 month",
         tools: ["Next.js", "Custom CMS", "REST API"],
         highlights: [
             "Built custom CMS enabling non-technical village staff to manage content independently",
@@ -131,11 +142,13 @@ export const projects: Project[] = [
         year: "2024",
         gradient: "linear-gradient(135deg, #555 0%, #1a1a1a 50%, #333 100%)",
         thumbnail: "/projects/vestra-thumb.png",
+        summary:
+            "Financial literacy app for Gen Z with budgeting tools, expense tracking, and financial health scoring.",
         description:
             "Built a comprehensive financial literacy and management application aimed at Gen Z. The platform features intuitive budgeting tools, expense tracking, and interactive data visualization to help users understand their cash flow. Implemented complex logic for financial health scoring and goal tracking, demonstrating a strong grasp of fintech product requirements.",
         client: "Competition Project",
         role: "Frontend Engineer",
-        duration: "1 months",
+        duration: "1 month",
         tools: ["Next.js", "TypeScript", "Tailwind CSS"],
         highlights: [
             "Built intuitive budgeting tools and expense tracking features",
