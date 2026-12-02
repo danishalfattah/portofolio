@@ -15,7 +15,7 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://danishalfattah.vercel.app"),
+  metadataBase: new URL("https://danishalfattah.my.id"),
   title: {
     default: "Muhammad Danish Alfattah Lubis — Portfolio",
     template: "%s | Muhammad Danish Alfattah Lubis",
@@ -44,14 +44,14 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Muhammad Danish Alfattah Lubis",
-      url: "https://danishalfattah.vercel.app",
+      url: "https://danishalfattah.my.id",
     },
   ],
   creator: "Muhammad Danish Alfattah Lubis",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://danishalfattah.vercel.app",
+    url: "https://danishalfattah.my.id",
     siteName: "Muhammad Danish Alfattah Lubis",
     title: "Muhammad Danish Alfattah Lubis — Portfolio",
     description:
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://danishalfattah.vercel.app",
+    canonical: "https://danishalfattah.my.id",
   },
 };
 

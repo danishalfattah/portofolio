@@ -9,10 +9,10 @@ export const metadata: Metadata = {
     title: "Projects — Danish Alfattah",
     description:
       "A curated collection of selected works spanning web apps, mobile apps, AI, and more by Danish Alfattah.",
-    url: "https://danishalfattah.vercel.app/projects",
+    url: "https://danishalfattah.my.id/projects",
   },
   alternates: {
-    canonical: "https://danishalfattah.vercel.app/projects",
+    canonical: "https://danishalfattah.my.id/projects",
   },
 };
 

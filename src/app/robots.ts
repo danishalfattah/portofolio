@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://danishalfattah.vercel.app/sitemap.xml",
+    sitemap: "https://danishalfattah.my.id/sitemap.xml",
   };
 }

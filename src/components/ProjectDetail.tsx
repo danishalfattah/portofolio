@@ -42,16 +42,16 @@ export default function ProjectDetail({ slug }: { slug: string }) {
     "@type": "CreativeWork",
     name: project.title,
     description: project.description,
-    url: `https://danishalfattah.vercel.app/projects/${project.slug}`,
+    url: `https://danishalfattah.my.id/projects/${project.slug}`,
     dateCreated: project.year,
     author: {
       "@type": "Person",
       name: "Muhammad Danish Alfattah Lubis",
-      url: "https://danishalfattah.vercel.app",
+      url: "https://danishalfattah.my.id",
     },
     keywords: project.tools.join(", "),
     ...(project.thumbnail && {
-      image: `https://danishalfattah.vercel.app${project.thumbnail}`,
+      image: `https://danishalfattah.my.id${project.thumbnail}`,
     }),
     ...(project.link && {
       mainEntityOfPage: project.link,

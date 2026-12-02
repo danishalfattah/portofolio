@@ -106,7 +106,7 @@ export default async function Image() {
           letterSpacing: "0.15em",
         }}
       >
-        danishalfattah.vercel.app
+        danishalfattah.my.id
       </div>
     </div>,
     {
