@@ -25,7 +25,6 @@ const ease = [0.25, 0.4, 0.25, 1] as const;
 export default function HeroSection() {
   const roles = [
     "SOFTWARE ENGINEER",
-    "BACKEND DEV",
     "FULL STACK DEV",
     "INFORMATICS STUDENT",
   ];
@@ -120,8 +119,8 @@ export default function HeroSection() {
             style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
             I&apos;m <strong className="font-semibold text-white">Danish</strong> — a
-            final-year Informatics student building backend APIs and full-stack
-            web apps, with two software engineering internships.
+            final-year Informatics student building full-stack web and mobile
+            apps, with two software engineering internships.
           </p>
         </motion.div>
 

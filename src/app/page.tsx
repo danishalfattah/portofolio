@@ -15,7 +15,7 @@ const jsonLd = {
       url: "https://danishalfattah.vercel.app",
       name: "Muhammad Danish Alfattah Lubis",
       description:
-        "Portfolio of Muhammad Danish Alfattah Lubis — Informatics Engineering at University of Brawijaya.",
+        "Portfolio of Muhammad Danish Alfattah Lubis, a full-stack software engineer and final-year Informatics Engineering student at Universitas Brawijaya. Web, mobile, and AI projects built with Next.js, TypeScript, PostgreSQL, Docker, and AWS.",
       publisher: {
         "@id": "https://danishalfattah.vercel.app/#person",
       },
@@ -27,10 +27,14 @@ const jsonLd = {
       url: "https://danishalfattah.vercel.app",
       jobTitle: "Software Engineer",
       description:
-        "Final-year Informatics Engineering student at University of Brawijaya building backend APIs and full-stack web applications.",
+        "Final-year Informatics Engineering student at Universitas Brawijaya building full-stack web and mobile applications.",
+      award: [
+        "1st Place, National Web Design Competition, INVOFEST 2025",
+        "1st Place, National Web Design Competition, IT FEST 18 (IT Commit) 2025",
+      ],
       alumniOf: {
         "@type": "CollegeOrUniversity",
-        name: "University of Brawijaya",
+        name: "Universitas Brawijaya",
       },
       sameAs: [
         "https://github.com/danishalfattah",

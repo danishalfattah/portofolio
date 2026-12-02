@@ -27,7 +27,7 @@ const skills = [
 ];
 
 const stats = [
-  { value: "2x", label: "Web Dev Champion" },
+  { value: "2x", label: "Web Design Champion" },
   { value: "2", label: "SWE Internships" },
   { value: "6+", label: "Projects Built" },
 ];
@@ -92,8 +92,8 @@ export default function AboutSection() {
                 Universitas Brawijaya (GPA 3.88/4.00). I&apos;ve built
                 concurrency-safe booking APIs, shipped a containerized backend
                 to AWS, and migrated 67,000+ helpdesk tickets to a new system in
-                production. I enjoy turning real requirements into reliable,
-                maintainable software.
+                production. I also won 1st place at two national web design
+                competitions, INVOFEST 2025 and IT FEST 18 (IT Commit) 2025.
               </p>
             </ScrollReveal>
 

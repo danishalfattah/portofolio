@@ -78,8 +78,8 @@ export default function ContactSection() {
             className="mx-auto mb-12 max-w-md text-base leading-relaxed text-white/40"
             style={{ fontFamily: "var(--font-inter), sans-serif" }}
           >
-            Have a project in mind or just want to say hello? I&apos;m always
-            open to new ideas and collaborations.
+            Want to talk about software, share an idea, or just say hello? My
+            inbox is always open.
           </p>
         </ScrollReveal>
 

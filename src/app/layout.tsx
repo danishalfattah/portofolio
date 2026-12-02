@@ -21,19 +21,25 @@ export const metadata: Metadata = {
     template: "%s | Muhammad Danish Alfattah Lubis",
   },
   description:
-    "Portfolio of Muhammad Danish Alfattah Lubis — Informatics Engineering Student at University of Brawijaya. Explore projects in web development, mobile apps, and AI.",
+    "Portfolio of Muhammad Danish Alfattah Lubis, a full-stack software engineer and final-year Informatics Engineering student at Universitas Brawijaya. Web, mobile, and AI projects built with Next.js, TypeScript, PostgreSQL, Docker, and AWS.",
   keywords: [
     "Danish Alfattah",
     "Muhammad Danish Alfattah Lubis",
-    "Software Developer",
+    "Software Engineer",
+    "Full Stack Developer",
     "Web Developer",
     "Portfolio",
-    "University of Brawijaya",
+    "Universitas Brawijaya",
+    "Informatics Engineering",
     "Next.js",
     "React",
     "TypeScript",
-    "Frontend Developer",
-    "Fullstack Developer",
+    "Node.js",
+    "PostgreSQL",
+    "Prisma",
+    "Docker",
+    "AWS",
+    "Kotlin",
   ],
   authors: [
     {
@@ -49,13 +55,13 @@ export const metadata: Metadata = {
     siteName: "Muhammad Danish Alfattah Lubis",
     title: "Muhammad Danish Alfattah Lubis — Portfolio",
     description:
-      "Portfolio of Muhammad Danish Alfattah Lubis — Informatics Engineering Student at University of Brawijaya. Explore projects in web development, mobile apps, and AI.",
+      "Portfolio of Muhammad Danish Alfattah Lubis, a full-stack software engineer and final-year Informatics Engineering student at Universitas Brawijaya. Web, mobile, and AI projects built with Next.js, TypeScript, PostgreSQL, Docker, and AWS.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Muhammad Danish Alfattah Lubis — Portfolio",
     description:
-      "Portfolio of Muhammad Danish Alfattah Lubis — Informatics Engineering Student at University of Brawijaya.",
+      "Portfolio of Muhammad Danish Alfattah Lubis, a full-stack software engineer and final-year Informatics Engineering student at Universitas Brawijaya. Web, mobile, and AI projects built with Next.js, TypeScript, PostgreSQL, Docker, and AWS.",
   },
   robots: {
     index: true,
